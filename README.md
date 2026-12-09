@@ -90,7 +90,7 @@ Si algo falla, miren [05 · Operación](documentacion/05-operacion.md) §3.
 3. Uno muestra el cambio en **phpMyAdmin**: base `tareas_equipo` → tabla `tarea` → **Examinar** (el estado pasó a TERMINADA).
 4. El otro prueba el **filtro** (Todos, PENDIENTE, TERMINADA) y explica el `for` de `filtrarPorEstado`.
 
-Guion completo, con la explicación del `for` línea por línea y preguntas probables: [10 · Guía de defensa](documentacion/10-guia-de-defensa.md).
+Para estudiar a fondo: **[DEFENSA.md](DEFENSA.md)** (cómo se hizo, cómo se conecta, cómo se corre, el `for` paso a paso y banco de preguntas). Guion corto: [10 · Guía de defensa](documentacion/10-guia-de-defensa.md).
 
 ## 5. Estructura
 
@@ -126,6 +126,7 @@ documentacion/                  01 a 10
 | [08 · Registro de cambios](documentacion/08-registro-de-cambios.md) | Historial |
 | [09 · Glosario](documentacion/09-glosario.md) | Términos |
 | [10 · Guía de defensa](documentacion/10-guia-de-defensa.md) | Guion, explicación del `for` y preguntas probables |
+| [DEFENSA.md](DEFENSA.md) | **Guía de estudio completa:** cómo se hizo, cómo se conecta, cómo se corre, el `for` paso a paso y banco de preguntas |
 
 ## 7. Trabajar en grupo con Git
 
