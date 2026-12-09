@@ -62,7 +62,7 @@
         </nav>
       </div>
 
-      <div class="envoltura" th:if="${!tareas.isEmpty()}">
+      <div class="envoltura" th:if="${tareas != null and !tareas.isEmpty()}">
         <table class="tabla">
           <thead><tr><th>ID</th><th>Tarea</th><th>Responsable</th><th>Estado</th><th></th></tr></thead>
           <tbody>
@@ -82,7 +82,7 @@
           </tbody>
         </table>
       </div>
-      <div class="vacio" th:if="${tareas.isEmpty()}">
+      <div class="vacio" th:if="${tareas == null or tareas.isEmpty()}">
         <svg class="i"><use href="#i-vacio"/></svg>
         <span th:text="${estado == 'Todos'} ? 'No hay tareas.' : 'No hay tareas con estado ' + ${estado} + '.'"></span>
       </div>
