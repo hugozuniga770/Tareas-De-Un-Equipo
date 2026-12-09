@@ -20,10 +20,12 @@ Sale en verde «Tarea guardada como PENDIENTE.» y la tarea aparece en el listad
 
 ## 2. Listado
 
+Arriba hay tres contadores: total de tareas, pendientes y terminadas.
+
 Cada fila muestra **ID**, **Tarea**, **Responsable** y **Estado** (amarillo PENDIENTE, verde TERMINADA).
 
 - **Marcar como terminada:** aparece solo en las pendientes. Al tocarlo, la tarea pasa a TERMINADA y la página se recarga.
-- **Filtro** (arriba a la derecha): **Todos** muestra todas; **PENDIENTE** solo las que faltan; **TERMINADA** solo las hechas. Si no hay ninguna, dice «No hay tareas con estado …».
+- **Filtro** (los tres botones arriba a la derecha del listado): **Todos** muestra todas; **PENDIENTE** solo las que faltan; **TERMINADA** solo las hechas. Si no hay ninguna, dice «No hay tareas con estado …».
 
 ## 3. Ver los datos en phpMyAdmin
 

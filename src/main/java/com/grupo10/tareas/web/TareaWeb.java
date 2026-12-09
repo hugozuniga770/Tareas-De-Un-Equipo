@@ -32,6 +32,9 @@ public class TareaWeb {
             modelo.addAttribute("tareas", controlador.listar(estado));
         }
         modelo.addAttribute("estado", estado);
+        modelo.addAttribute("total", controlador.listar(TareaControlador.TODOS).size());
+        modelo.addAttribute("pendientes", controlador.listar("PENDIENTE").size());
+        modelo.addAttribute("terminadas", controlador.listar("TERMINADA").size());
         modelo.addAttribute("estados", new String[] {TareaControlador.TODOS, "PENDIENTE", "TERMINADA"});
         return "index";
     }

@@ -11,3 +11,4 @@
 | ID | Fecha | Qué cambia | Motivo | Afecta |
 | :-- | :-- | :-- | :-- | :-- |
 | C-01 | 09/12/2026 | Versión 1.0: formulario, listado con «Marcar como terminada», filtro con `for` con índice, tabla `tarea` en MariaDB, 12 pruebas y documentación 01 a 10 | Enunciado del Grupo 10 (Programación II, temas 8 y 9) | Todo el repositorio |
+| C-02 | 09/12/2026 | Pantalla con tema oscuro, gris y minimalista; contadores de total, pendientes y terminadas; filtro con botones | Que se vea más prolija | `index.html`, `estilo.css`, `TareaWeb` |

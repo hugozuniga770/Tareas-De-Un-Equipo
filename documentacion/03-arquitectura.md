@@ -100,7 +100,7 @@ Con **Todos** no se llama a este método: `listar` devuelve directamente la list
 
 **Marcar como terminada:** botón → `POST /tareas/{id}/terminar` → `TareaControlador.cambiarEstado(id)` → `TareaRepositorio.cambiarEstado(id)` (UPDATE) → `true`: «Tarea marcada como TERMINADA.»; `false`: «No se cambió…» → vuelve a `/` con el mismo filtro y el listado recargado.
 
-**Filtrar:** el select → `GET /?estado=PENDIENTE` → `TareaControlador.listar("PENDIENTE")` → `repositorio.listar()` + `filtrarPorEstado` → la página muestra solo esas.
+**Filtrar:** los botones del filtro → `GET /?estado=PENDIENTE` → `TareaControlador.listar("PENDIENTE")` → `repositorio.listar()` + `filtrarPorEstado` → la página muestra solo esas.
 
 ## 7. Decisiones
 
