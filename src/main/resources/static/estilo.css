@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Segoe UI, Arial, sans-serif; background: #f3f4f6; color: #1f2937; }
+main { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+h1 { margin: 0; }
+.sub { margin: 4px 0 20px; color: #6b7280; }
+.tarjeta { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 20px; margin-bottom: 16px; }
+h2 { margin: 0 0 12px; font-size: 1.1rem; }
+.formulario { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; color: #374151; }
+input, select { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 1rem; min-width: 220px; }
+select { min-width: 160px; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; font-size: .95rem; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+.cabecera { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e7eb; }
+th { font-size: .85rem; color: #6b7280; }
+td form { margin: 0; }
+.estado { padding: 2px 8px; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+.estado.pendiente { background: #fef3c7; color: #92400e; }
+.estado.terminada { background: #d1fae5; color: #065f46; }
+.aviso { padding: 10px 14px; border-radius: 6px; }
+.aviso.ok { background: #d1fae5; color: #065f46; }
+.aviso.error { background: #fee2e2; color: #991b1b; }
+.vacio { color: #6b7280; }

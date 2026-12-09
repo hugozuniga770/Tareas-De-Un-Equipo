@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tareas de un equipo</title>
+  <link rel="stylesheet" th:href="@{/estilo.css}">
+</head>
+<body>
+<main>
+  <h1>Tareas de un equipo</h1>
+  <p class="sub">Quién quedó a cargo de cada tarea y cuáles faltan terminar.</p>
+
+  <p class="aviso ok" th:if="${ok}" th:text="${ok}"></p>
+  <p class="aviso error" th:if="${error}" th:text="${error}"></p>
+
+  <section class="tarjeta">
+    <h2>Nueva tarea</h2>
+    <form method="post" th:action="@{/tareas}" class="formulario">
+      <label>Nombre de la tarea
+        <input name="nombreTarea" maxlength="100" required>
+      </label>
+      <label>Responsable
+        <input name="responsable" maxlength="100" required>
+      </label>
+      <button type="submit">Guardar</button>
+    </form>
+  </section>
+
+  <section class="tarjeta">
+    <div class="cabecera">
+      <h2>Listado</h2>
+      <form method="get" th:action="@{/}" class="filtro">
+        <label>Filtro
+          <select name="estado" onchange="this.form.submit()">
+            <option th:each="e : ${estados}" th:value="${e}" th:text="${e}" th:selected="${e == estado}"></option>
+          </select>
+        </label>
+        <noscript><button type="submit">Filtrar</button></noscript>
+      </form>
+    </div>
+
+    <table th:if="${!tareas.isEmpty()}">
+      <thead><tr><th>ID</th><th>Tarea</th><th>Responsable</th><th>Estado</th><th></th></tr></thead>
+      <tbody>
+        <tr th:each="t : ${tareas}">
+          <td th:text="${t.id}"></td>
+          <td th:text="${t.nombreTarea}"></td>
+          <td th:text="${t.responsable}"></td>
+          <td><span class="estado" th:classappend="${#strings.toLowerCase(t.estado)}" th:text="${t.estado}"></span></td>
+          <td>
+            <form th:if="${t.estado == 'PENDIENTE'}" method="post" th:action="@{/tareas/{id}/terminar(id=${t.id})}">
+              <input type="hidden" name="estado" th:value="${estado}">
+              <button type="submit">Marcar como terminada</button>
+            </form>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="vacio" th:if="${tareas.isEmpty()}"
+       th:text="${estado == 'Todos'} ? 'No hay tareas.' : 'No hay tareas con estado ' + ${estado} + '.'"></p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS tarea (
+  id           INT AUTO_INCREMENT PRIMARY KEY,
+  nombre_tarea VARCHAR(100) NOT NULL,
+  responsable  VARCHAR(100) NOT NULL,
+  estado       VARCHAR(20)  NOT NULL DEFAULT 'PENDIENTE'
+);
